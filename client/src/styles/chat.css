@@ -1,0 +1,79 @@
+.chat-container {
+    height: 100vh;
+    max-height: 100vh;
+    overflow: hidden;
+}
+
+.conversations-sidebar {
+    border-right: 1px solid #dee2e6;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.chat-area {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.messages-area {
+    flex: 1;
+    background-color: #fafafa;
+    min-height: 0;
+}
+
+.message-input {
+    background-color: #f8f9fa;
+}
+
+.user-list-item:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.typing-indicator {
+    font-size: 0.875rem;
+    color: #6c757d;
+    font-style: italic;
+}
+
+/* Scrollbar styling */
+.conversations-sidebar::-webkit-scrollbar,
+.messages-area::-webkit-scrollbar {
+    width: 6px;
+}
+
+.conversations-sidebar::-webkit-scrollbar-track,
+.messages-area::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.conversations-sidebar::-webkit-scrollbar-thumb,
+.messages-area::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+}
+
+.conversations-sidebar::-webkit-scrollbar-thumb:hover,
+.messages-area::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Message bubble styling */
+.message-bubble {
+    max-width: 70%;
+    border-radius: 18px;
+}
+
+.message-bubble.own {
+    border-bottom-right-radius: 4px;
+}
+
+.message-bubble.other {
+    border-bottom-left-radius: 4px;
+}
